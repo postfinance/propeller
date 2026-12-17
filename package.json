@@ -22,15 +22,15 @@
     "prettier:format": "npm run prettier -- --write"
   },
   "devDependencies": {
-    "@commitlint/config-conventional": "21.2.4",
-    "@openapitools/openapi-generator-cli": "2.42.0",
-    "@semantic-release/exec": "7.1.0",
-    "@semantic-release/github": "12.0.10",
-    "commitlint": "21.2.4",
-    "counterfact": "2.16.6",
+    "@commitlint/config-conventional": "21.3.0",
+    "@openapitools/openapi-generator-cli": "2.44.1",
+    "@semantic-release/exec": "8.0.0",
+    "@semantic-release/github": "13.0.0",
+    "commitlint": "21.3.0",
+    "counterfact": "4.2.1",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
-    "prettier": "3.9.10",
-    "prettier-plugin-packagejson": "3.0.2"
+    "lint-staged": "17.7.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-packagejson": "3.1.0"
   }
 }
